@@ -1,2 +1,50 @@
 <!doctype html>
-<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TV-újság – próba</title><style>body{font: bold 20pt/1.35 Arial,sans-serif;color:#000;background:#fff;margin:16px auto;max-width:900px;padding:0 12px}h1{font-size:28pt}h2{font-size:24pt}button{font:inherit;color:#000;background:#fff;border:3px solid #000;padding:12px;cursor:pointer}button:focus-visible{outline:4px solid #000;outline-offset:5px}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:6px 0;border-bottom:1.5px solid #000;vertical-align:top}th[scope=row]{width:5em;white-space:nowrap} @page{size:A4 portrait;margin:10mm}@media print{body{margin:0;padding:0;max-width:none}button,.help{display:none}h2{break-after:avoid}tr{break-inside:avoid}}</style></head><body><main><h1>TV-újság – próbalap</h1><button type="button" onclick="window.print()">Próbalap nyomtatása</button><p class="help">A nyomtatáshoz nyomja meg a Tab billentyűt, majd az Entert, amikor a nyomtatás gombot hallja.</p><p>Mintaadatok – nem aktuális műsor. 14:00–22:00.</p><div id="channels"></div></main><script>const names=['ATV','ATV Extra','RTL','Super TV2','M4 Sport','TV2','Duna TV'];const root=document.getElementById('channels');for(const name of names){const section=document.createElement('section');const h=document.createElement('h2');h.textContent=name;section.append(h);const table=document.createElement('table');table.setAttribute('aria-label',name+' – minta műsor');for(const [time,title] of [['14:00','Délutáni műsor'],['16:30','Ismeretterjesztő műsor'],['18:00','Esti műsor'],['20:00','Film'],['22:00','Késő esti műsor']]){const tr=table.insertRow();const th=document.createElement('th');th.scope='row';th.textContent=time;tr.append(th);tr.insertCell().textContent=title;}section.append(table);root.append(section);}</script></body></html>
+<html lang="hu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>TV-újság – próbalap 2</title>
+<style>body{font:bold 20pt/1.35 Arial,sans-serif;color:#000;background:#fff;margin:16px auto;max-width:900px;padding:0 12px}.page-title{font-size:28pt;margin:.6em 0}.channel{font-size:24pt;margin:1em 0 .35em;break-after:avoid}.program{margin:0;padding:5px 0;border-bottom:1.5px solid #000;padding-left:4em;text-indent:-4em;break-inside:avoid}.time{display:inline-block;width:4em;text-indent:0}button{font:inherit;color:#000;background:#fff;border:3px solid #000;padding:12px;cursor:pointer}button:focus-visible{outline:4px solid #000;outline-offset:5px}@page{size:A4 portrait;margin:10mm}@media print{body{margin:0;padding:0;max-width:none}button,.help{display:none}.channel{break-after:avoid}.program{break-inside:avoid}}</style></head><body>
+<p class="page-title">TV-újság – próbalap 2</p>
+<button type="button" onclick="window.print()">Próbalap nyomtatása</button>
+<p class="help">Nyomtatás: Tab, majd Enter, vagy Ctrl + P.</p>
+<p>Mintaadatok – nem aktuális műsor. 14:00–22:00.</p>
+<p class="channel">ATV</p>
+<p class="program"><span class="time">14:00</span> Délutáni műsor</p>
+<p class="program"><span class="time">16:30</span> Ismeretterjesztő műsor</p>
+<p class="program"><span class="time">18:00</span> Esti műsor</p>
+<p class="program"><span class="time">20:00</span> Film</p>
+<p class="program"><span class="time">22:00</span> Késő esti műsor</p>
+<p class="channel">ATV Extra</p>
+<p class="program"><span class="time">14:00</span> Délutáni műsor</p>
+<p class="program"><span class="time">16:30</span> Ismeretterjesztő műsor</p>
+<p class="program"><span class="time">18:00</span> Esti műsor</p>
+<p class="program"><span class="time">20:00</span> Film</p>
+<p class="program"><span class="time">22:00</span> Késő esti műsor</p>
+<p class="channel">RTL</p>
+<p class="program"><span class="time">14:00</span> Délutáni műsor</p>
+<p class="program"><span class="time">16:30</span> Ismeretterjesztő műsor</p>
+<p class="program"><span class="time">18:00</span> Esti műsor</p>
+<p class="program"><span class="time">20:00</span> Film</p>
+<p class="program"><span class="time">22:00</span> Késő esti műsor</p>
+<p class="channel">Super TV2</p>
+<p class="program"><span class="time">14:00</span> Délutáni műsor</p>
+<p class="program"><span class="time">16:30</span> Ismeretterjesztő műsor</p>
+<p class="program"><span class="time">18:00</span> Esti műsor</p>
+<p class="program"><span class="time">20:00</span> Film</p>
+<p class="program"><span class="time">22:00</span> Késő esti műsor</p>
+<p class="channel">M4 Sport</p>
+<p class="program"><span class="time">14:00</span> Délutáni műsor</p>
+<p class="program"><span class="time">16:30</span> Ismeretterjesztő műsor</p>
+<p class="program"><span class="time">18:00</span> Esti műsor</p>
+<p class="program"><span class="time">20:00</span> Film</p>
+<p class="program"><span class="time">22:00</span> Késő esti műsor</p>
+<p class="channel">TV2</p>
+<p class="program"><span class="time">14:00</span> Délutáni műsor</p>
+<p class="program"><span class="time">16:30</span> Ismeretterjesztő műsor</p>
+<p class="program"><span class="time">18:00</span> Esti műsor</p>
+<p class="program"><span class="time">20:00</span> Film</p>
+<p class="program"><span class="time">22:00</span> Késő esti műsor</p>
+<p class="channel">Duna TV</p>
+<p class="program"><span class="time">14:00</span> Délutáni műsor</p>
+<p class="program"><span class="time">16:30</span> Ismeretterjesztő műsor</p>
+<p class="program"><span class="time">18:00</span> Esti műsor</p>
+<p class="program"><span class="time">20:00</span> Film</p>
+<p class="program"><span class="time">22:00</span> Késő esti műsor</p>
+</body></html>
